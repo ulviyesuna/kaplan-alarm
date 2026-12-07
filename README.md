@@ -2,6 +2,8 @@
 
 Şınav çekmeden susmayan çalar saat. Android için.
 
+> **English:** An Android alarm clock that won't stop until you do your push-ups. It counts them with the front camera, entirely on-device (the app has no internet permission). The app is in Turkish only.
+
 ## Ne yapar?
 
 - Alarm kurarsın: saat, şınav sayısı (en fazla 30) ve günler.
